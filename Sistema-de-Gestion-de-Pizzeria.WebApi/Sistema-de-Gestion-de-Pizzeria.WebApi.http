@@ -1,0 +1,6 @@
+@Sistema_de_Gestion_de_Pizzeria.WebApi_HostAddress = http://localhost:5046
+
+GET {{Sistema_de_Gestion_de_Pizzeria.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

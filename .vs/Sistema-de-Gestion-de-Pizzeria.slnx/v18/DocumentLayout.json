@@ -1,0 +1,48 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Tareas Uni\\Programacion 4\\Proyecto Final\\Sistema-de-Gestion-de-Pizzeria\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{62A071A9-391C-9C4B-13F3-70F04E691A90}|Sistema-de-Gestion-de-Pizzeria.UI\\Sistema-de-Gestion-de-Pizzeria.UI.csproj|f:\\tareas uni\\programacion 4\\proyecto final\\sistema-de-gestion-de-pizzeria\\sistema-de-gestion-de-pizzeria.ui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{62A071A9-391C-9C4B-13F3-70F04E691A90}|Sistema-de-Gestion-de-Pizzeria.UI\\Sistema-de-Gestion-de-Pizzeria.UI.csproj|solutionrelative:sistema-de-gestion-de-pizzeria.ui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "F:\\Tareas Uni\\Programacion 4\\Proyecto Final\\Sistema-de-Gestion-de-Pizzeria\\Sistema-de-Gestion-de-Pizzeria.UI\\Form1.cs",
+              "RelativeDocumentMoniker": "Sistema-de-Gestion-de-Pizzeria.UI\\Form1.cs",
+              "ToolTip": "F:\\Tareas Uni\\Programacion 4\\Proyecto Final\\Sistema-de-Gestion-de-Pizzeria\\Sistema-de-Gestion-de-Pizzeria.UI\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Sistema-de-Gestion-de-Pizzeria.UI\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T04:08:44.097Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

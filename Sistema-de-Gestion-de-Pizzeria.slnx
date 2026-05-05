@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Sistema-de-Gestion-de-Pizzeria.Data/Sistema-de-Gestion-de-Pizzeria.Data.csproj" />
+  <Project Path="Sistema-de-Gestion-de-Pizzeria.UI/Sistema-de-Gestion-de-Pizzeria.UI.csproj" />
+  <Project Path="Sistema-de-Gestion-de-Pizzeria.WebApi/Sistema-de-Gestion-de-Pizzeria.WebApi.csproj" />
+</Solution>
