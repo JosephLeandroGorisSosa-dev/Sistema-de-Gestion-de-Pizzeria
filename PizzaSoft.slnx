@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="PizzaSoft.Data/PizzaSoft.Data.csproj" />
+  <Project Path="PizzaSoft.UI/PizzaSoft.UI.csproj" />
+  <Project Path="PizzaSoft.WebApi/PizzaSoft.WebApi.csproj" />
+</Solution>
